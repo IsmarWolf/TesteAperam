@@ -15,7 +15,7 @@ O projeto está dividido em três partes:
 ### Parte 2 - Manipulação de Listas
 - Criei uma classe `ProdutoGrid` para representar produtos
 - Implementei um método que trabalha com listas de objetos
-- Aprendi sobre tipos de dados e propriedades em C#
+- Aprendi sobre tipos de dados e propriedades do C#
 
 ### Parte 3 - Questões Teóricas
 - Respondi questões sobre conceitos fundamentais de C#
@@ -27,25 +27,23 @@ O projeto está dividido em três partes:
    - Você pode baixar em: https://dotnet.microsoft.com/download
 
 2. Para executar a Parte 1:
-   ```powershell
+   powershell
    cd Parte1
    dotnet run
-   ```
+  
 
 3. Para executar a Parte 2:
-   ```powershell
+   powershell
    cd Parte2
    dotnet run
-   ```
+  
 
-## O Que Aprendi
+## O Que Tive que Aprender
 
-- Como estruturar um projeto C# básico
 - Trabalhar com classes e herança
 - Manipular listas de objetos
 - Tratamento de erros com try/catch
 - Retornar dados em formato JSON
-- Criar propriedades em classes
 
 ## Decisões de Projeto
 
@@ -61,14 +59,6 @@ O projeto está dividido em três partes:
    - Mantive o código simples e direto
    - Foquei em fazer exatamente o que foi pedido
 
-## Próximos Passos
-
-Algumas coisas que eu gostaria de melhorar no futuro:
-- Adicionar testes unitários
-- Implementar mais funcionalidades no controlador de produtos
-- Melhorar a documentação
-- Adicionar validações mais robustas
-
 ## Requisitos
 
 - .NET 9.0
@@ -76,4 +66,4 @@ Algumas coisas que eu gostaria de melhorar no futuro:
 
 ## Observações
 
-Este é meu primeiro projeto em C# e estou aprendendo muito com ele. Se você tiver sugestões ou encontrar problemas, fique à vontade para abrir uma issue!
+Este foi meu primeiro projeto em C#, tive a oportunidade de aprender muito com ele. 
