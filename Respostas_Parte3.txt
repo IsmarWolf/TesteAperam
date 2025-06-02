@@ -1,0 +1,90 @@
+TESTE APERAM - PARTE 3
+Questões de Compreensão de Conceitos de Programação
+
+3.1) Análise do código:
+
+int x = 10;
+int y = x;
+x = 5;
+Console.WriteLine(y);
+
+Resposta: Será impresso o valor 10.
+
+Justificativa:
+- Quando 'x' recebe o valor 10, este valor é armazenado na memória
+- Quando 'y = x' é executado, y recebe uma CÓPIA do valor de x (10)
+- Quando alteramos x para 5, isso não afeta y, pois tipos primitivos (como int) são tipos por valor
+- Portanto, y mantém o valor 10 que recebeu inicialmente
+
+3.2) Classes públicas vs privadas:
+
+Public (pública):
+- Pode ser acessada de qualquer lugar do projeto ou outros projetos que referenciem este
+- Útil para classes que precisam ser utilizadas em diferentes partes do sistema
+- Indicada para definir a interface pública do seu sistema
+
+Private (privada):
+- Só pode ser acessada dentro do mesmo arquivo/contexto onde foi declarada
+- Útil para classes auxiliares internas que não devem ser expostas
+- Indicada para implementações que devem ficar encapsuladas
+
+Quando usar cada uma:
+- Use public quando a classe faz parte da API pública do seu sistema
+- Use private quando a classe é apenas um detalhe de implementação
+- Public para modelos de domínio, controllers, services
+- Private para classes utilitárias internas, helpers específicos
+
+3.3) Bloco try/catch:
+
+Função:
+- Permite tratar erros e exceções que podem ocorrer durante a execução do código
+- Evita que o programa termine de forma abrupta
+- Permite tomar ações alternativas em caso de erro
+
+Boas práticas:
+1. Seja específico nas exceções que você captura
+2. Não deixe blocos catch vazios
+3. Log adequado das exceções
+4. Trate apenas as exceções que você pode resolver
+5. Use finally quando precisar garantir que um código seja executado
+6. Evite usar try/catch para controle de fluxo normal do programa
+7. Documente as exceções que seu método pode lançar
+
+3.4) Modificador override:
+
+O modificador override é usado para:
+- Implementar um método virtual definido em uma classe base
+- Modificar o comportamento do método da classe base na classe derivada
+- Permitir polimorfismo em tempo de execução
+
+Diferenças entre virtual, override e new:
+
+virtual:
+- Marca um método na classe base que pode ser sobrescrito
+- Permite que classes derivadas implementem sua própria versão
+- Define um contrato que pode ser especializado
+
+override:
+- Implementa um método virtual da classe base
+- Deve ter a mesma assinatura do método base
+- Permite polimorfismo (o método correto será chamado baseado no tipo real do objeto)
+
+new:
+- Oculta o método da classe base
+- Não é polimorfismo verdadeiro
+- O método chamado depende do tipo da referência, não do objeto
+- Geralmente considerado uma má prática, pois pode causar confusão
+
+Exemplo prático:
+
+class Base {
+    public virtual void Metodo() { }  // Pode ser sobrescrito
+}
+
+class Derivada : Base {
+    public override void Metodo() { } // Implementa o método virtual
+}
+
+class Outra : Base {
+    public new void Metodo() { }      // Oculta o método da base
+}
