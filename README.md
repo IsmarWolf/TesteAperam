@@ -1,6 +1,6 @@
 # Teste de Programação C# - Aperam
 
-Olá! Este é meu projeto de teste em C#, onde estou aprendendo e praticando conceitos importantes de programação orientada a objetos.
+Projeto de teste em C# para Aperam.
 
 ## Estrutura do Projeto
 
