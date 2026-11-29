@@ -68,4 +68,8 @@ O projeto está dividido em três partes:
 
 ## Observações
 
-Este foi meu primeiro projeto em C#, tive a oportunidade de aprender muito com ele. 
+Este foi meu primeiro projeto em C#, tive a oportunidade de aprender muito com ele.
+
+## Licença
+
+[PolyForm Noncommercial 1.0.0](LICENSE.md): livre para usar, estudar e modificar para fins não comerciais. Uso comercial ou venda não é permitido sem autorização.
