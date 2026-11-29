@@ -1,6 +1,8 @@
 # Teste de Programação C# - Aperam
 
-Projeto de teste em C# para Aperam.
+Teste de programação em C# que fiz no processo seletivo de estágio da Aperam: um controlador MVC básico, manipulação de listas e questões teóricas.
+
+*C# programming test I took to get into the Aperam internship: a basic MVC controller, list handling and theory questions.*
 
 ## Estrutura do Projeto
 
@@ -27,16 +29,16 @@ O projeto está dividido em três partes:
    - Você pode baixar em: https://dotnet.microsoft.com/download
 
 2. Para executar a Parte 1:
-   powershell
+   ```powershell
    cd Parte1
    dotnet run
-  
+   ```
 
 3. Para executar a Parte 2:
-   powershell
+   ```powershell
    cd Parte2
    dotnet run
-  
+   ```
 
 ## O Que Tive que Aprender
 
